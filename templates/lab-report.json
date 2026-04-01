@@ -1,0 +1,19 @@
+{
+  "id": "lab-report",
+  "name": "通用实验报告模板",
+  "description": "适用于实验报告、课程设计和实验课程提交文档。",
+  "category": "实验报告",
+  "is_default": false,
+  "applicable_scenarios": ["实验报告", "课程设计", "实验课程"],
+  "rules": {
+    "page": {
+      "margin_top_cm": 2.5,
+      "margin_bottom_cm": 2.5,
+      "margin_left_cm": 3.18,
+      "margin_right_cm": 2.54
+    },
+    "headings": {
+      "auto_numbering": true
+    }
+  }
+}

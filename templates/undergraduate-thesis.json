@@ -1,0 +1,22 @@
+{
+  "id": "undergraduate-thesis",
+  "name": "本科毕业论文模板",
+  "description": "适用于本科毕业论文初稿的基础排版规范。",
+  "category": "毕业论文",
+  "is_default": false,
+  "applicable_scenarios": ["本科毕业论文", "毕业设计说明书"],
+  "rules": {
+    "page": {
+      "margin_left_cm": 3.18,
+      "margin_right_cm": 2.54,
+      "gutter_cm": 0.5
+    },
+    "text": {
+      "font_size_pt": 12.0,
+      "line_spacing": 1.5
+    },
+    "references": {
+      "style": "GB/T 7714"
+    }
+  }
+}

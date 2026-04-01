@@ -1,0 +1,40 @@
+### Health
+GET http://127.0.0.1:8000/health
+
+### List templates
+GET http://127.0.0.1:8000/api/templates
+
+### Upload document
+POST http://127.0.0.1:8000/api/documents/upload
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="sample.docx"
+Content-Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+
+< ./sample.docx
+--boundary--
+
+### Parse document
+GET http://127.0.0.1:8000/api/documents/{document_id}/parse
+
+### Diagnose document with template
+POST http://127.0.0.1:8000/api/documents/{document_id}/diagnose
+Content-Type: application/json
+
+{
+  "template_id": "course-report"
+}
+
+### Repair document with custom rules
+POST http://127.0.0.1:8000/api/documents/{document_id}/repair
+Content-Type: application/json
+
+{
+  "rules": {
+    "text": {
+      "font_size_pt": 12,
+      "line_spacing": 1.5
+    }
+  }
+}

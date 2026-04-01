@@ -1,0 +1,21 @@
+{
+  "id": "resume",
+  "name": "通用简历模板",
+  "description": "适用于求职简历与申请材料的简洁布局风格。",
+  "category": "简历",
+  "is_default": false,
+  "applicable_scenarios": ["个人简历", "留学申请", "求职材料"],
+  "rules": {
+    "page": {
+      "margin_top_cm": 1.8,
+      "margin_bottom_cm": 1.8,
+      "margin_left_cm": 2.0,
+      "margin_right_cm": 2.0
+    },
+    "text": {
+      "font_size_pt": 11.0,
+      "first_line_indent_chars": 0,
+      "alignment": "left"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "master-thesis",
+  "name": "硕士论文模板",
+  "description": "为硕士论文提供更严格的页边距与章节样式基础设置。",
+  "category": "硕士论文",
+  "is_default": false,
+  "applicable_scenarios": ["硕士论文", "学位论文"],
+  "rules": {
+    "page": {
+      "margin_top_cm": 3.0,
+      "margin_bottom_cm": 2.6,
+      "margin_left_cm": 3.2,
+      "margin_right_cm": 2.6
+    },
+    "headings": {
+      "keep_with_next": true
+    },
+    "references": {
+      "style": "GB/T 7714"
+    }
+  }
+}

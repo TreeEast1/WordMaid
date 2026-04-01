@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+  background-image:
+    radial-gradient(circle at top left, rgba(191, 219, 254, 0.45), transparent 30%),
+    linear-gradient(180deg, #f8fbff 0%, #f8fafc 42%, #f1f5f9 100%);
+}
+
+a {
+  @apply text-inherit no-underline;
+}
+
+.container-shell {
+  @apply mx-auto max-w-6xl px-4 md:px-6;
+}
+
+.panel {
+  @apply rounded-2xl border border-slate-200/80 bg-white/90 shadow-panel backdrop-blur;
+}
+
+.panel-muted {
+  @apply rounded-2xl border border-slate-200 bg-slate-50/90;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-700;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50;
+}
+
+.input {
+  @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100;
+}
+
+.label {
+  @apply mb-2 block text-sm font-medium text-slate-700;
+}
